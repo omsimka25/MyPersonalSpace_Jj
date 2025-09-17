@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Space</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>🚀 Welcome to My Space!</h1>
+  <p id ="message">Showing soon!🎉</p>
+  <button onclick="sayHello()">Say Hello</button>
+  <button onclick="changeBackground()">Change Background</button>
+  <button onclick="changeText()">Change Text</button>
+<script src="jas.js"></script>
+</body>
+</html>
+
+function sayHello(){
+    alert ("Hello Mga Panget");
+    console.log("Js is running!");
+}
+function changeBackground(){
+    const colors = ["#f0f0f0","#ffe4e1","#e6ffe6", "#e6f0ff","#fff0b3"];
+    const randomColor = colors [Math.floor(Math.random()*colors.length)]
+    document.body.style.background = randomColor;
+}
+function changeText(){
+    const para = document.getElementById ("message");
+    para.textContent = "Happy Holidays!";
+    if(para) {
+        para.textContent = "Merry Christmas!";
+    }else {
+        console.error("Patawad Muna!");
+    }
+}
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f0f0f0;
+    margin: 0;
+    padding: 50px;
+    transition: background 0.5s ease;
+}
+h1 {
+    color: #333;
+}
+p {
+   color: #666; 
+}
+button {
+    background: #0070f3;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+button:hover {
+    background: #0059c1;
+}
